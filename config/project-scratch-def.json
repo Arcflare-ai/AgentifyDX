@@ -1,7 +1,7 @@
 {
   "orgName": "AgentifyDX Scratch",
   "edition": "Developer",
-  "features": ["EnableSetPasswordInApi"],
+  "features": ["EnableSetPasswordInApi", "Einstein1AIPlatform"],
   "settings": {
     "lightningExperienceSettings": {
       "enableS1DesktopEnabled": true
@@ -9,11 +9,11 @@
     "mobileSettings": {
       "enableS1EncryptedStoragePref2": false
     },
-    "einsteinGPTSettings": {
-      "enableEinsteinGPTForDevelopers": true
+    "agentPlatformSettings": {
+      "enableAgentPlatform": true
     },
-    "botSettings": {
-      "enableBots": true
+    "einsteinGptSettings": {
+      "enableEinsteinGptPlatform": true
     }
   }
 }
