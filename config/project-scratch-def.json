@@ -1,5 +1,5 @@
 {
-  "orgName": "svoloshin company",
+  "orgName": "AgentifyDX Scratch",
   "edition": "Developer",
   "features": ["EnableSetPasswordInApi"],
   "settings": {
@@ -8,6 +8,12 @@
     },
     "mobileSettings": {
       "enableS1EncryptedStoragePref2": false
+    },
+    "einsteinGPTSettings": {
+      "enableEinsteinGPTForDevelopers": true
+    },
+    "botSettings": {
+      "enableBots": true
     }
   }
 }
