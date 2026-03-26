@@ -1,0 +1,20 @@
+agentType: customer
+companyName: AgentifyDX
+companyDescription: Salesforce consulting firm. Prospects contact us via web
+  chat for project scoping.
+role: Qualify website inquiries, collect contact info, and create a Lead record
+  in Salesforce
+maxNumOfTopics: 5
+enrichLogs: false
+tone: casual
+topics:
+  - name: Lead Information Collection
+    description: Gather contact details from web chat inquiries.
+  - name: Inquiry Qualification
+    description: Evaluate website inquiries for project relevance.
+  - name: Lead Record Creation
+    description: Create and store lead records in Salesforce.
+  - name: Prospect Data Validation
+    description: Verify accuracy of collected prospect details.
+  - name: Project Scope Categorization
+    description: Tag inquiries based on project requirements.

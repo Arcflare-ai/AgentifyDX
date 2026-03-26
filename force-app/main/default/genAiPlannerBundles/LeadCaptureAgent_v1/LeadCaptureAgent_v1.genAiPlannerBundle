@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Qualify website inquiries, collect contact info, and create a Lead record in Salesforce</description>
+    <localTopicLinks>
+        <genAiPluginName>ambiguous_question_16jBh000002QG6P</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>escalation_16jBh000002QG6P</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>inquiry_qualification_16jBh000002QG6P</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>lead_information_collection_16jBh000002QG6P</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>lead_record_creation_16jBh000002QG6P</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>off_topic_16jBh000002QG6P</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>project_scope_categorization_16jBh000002QG6P</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>prospect_data_validation_16jBh000002QG6P</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>topic_selector_16jBh000002QG6P</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>ambiguous_question_16jBh000002QG6P</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Redirect conversation to relevant topics when user request is too ambiguous</description>
+        <developerName>ambiguous_question_16jBh000002QG6P</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179Bh00000017HB</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179Bh00000017HB</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>ambiguous_question</localDeveloperName>
+        <masterLabel>Ambiguous Question</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>topic_selector_16jBh000002QG6P</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Welcome the user and determine the appropriate topic based on user input</description>
+        <developerName>topic_selector_16jBh000002QG6P</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179Bh00000017HD</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179Bh00000017HD</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>topic_selector</localDeveloperName>
+        <masterLabel>Topic Selector</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>project_scope_categorization_16jBh000002QG6P</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Tag inquiries based on project requirements.</description>
+        <developerName>project_scope_categorization_16jBh000002QG6P</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179Bh00000017HC</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179Bh00000017HC</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>project_scope_categorization</localDeveloperName>
+        <masterLabel>Project Scope Categorization</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>lead_record_creation_16jBh000002QG6P</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Create and store lead records in Salesforce.</description>
+        <developerName>lead_record_creation_16jBh000002QG6P</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179Bh00000017HF</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179Bh00000017HF</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>lead_record_creation</localDeveloperName>
+        <masterLabel>Lead Record Creation</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>escalation_16jBh000002QG6P</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Handles requests from users who want to transfer or escalate their conversation to a live human agent.</description>
+        <developerName>escalation_16jBh000002QG6P</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179Bh00000017HE</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179Bh00000017HE</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>escalation</localDeveloperName>
+        <masterLabel>Escalation</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>inquiry_qualification_16jBh000002QG6P</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Evaluate website inquiries for project relevance.</description>
+        <developerName>inquiry_qualification_16jBh000002QG6P</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179Bh00000017HH</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179Bh00000017HH</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>inquiry_qualification</localDeveloperName>
+        <masterLabel>Inquiry Qualification</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>off_topic_16jBh000002QG6P</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Redirect conversation to relevant topics when user request goes off-topic</description>
+        <developerName>off_topic_16jBh000002QG6P</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179Bh00000017HG</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179Bh00000017HG</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>off_topic</localDeveloperName>
+        <masterLabel>Off Topic</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>lead_information_collection_16jBh000002QG6P</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Gather contact details from web chat inquiries.</description>
+        <developerName>lead_information_collection_16jBh000002QG6P</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179Bh00000017HJ</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179Bh00000017HJ</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>lead_information_collection</localDeveloperName>
+        <masterLabel>Lead Information Collection</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>prospect_data_validation_16jBh000002QG6P</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Verify accuracy of collected prospect details.</description>
+        <developerName>prospect_data_validation_16jBh000002QG6P</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179Bh00000017HI</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179Bh00000017HI</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>prospect_data_validation</localDeveloperName>
+        <masterLabel>Prospect Data Validation</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <masterLabel>LeadCaptureAgent</masterLabel>
+    <plannerType>Atlas__ConcurrentMultiAgentOrchestration</plannerType>
+</GenAiPlannerBundle>
